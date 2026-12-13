@@ -1,0 +1,1658 @@
+/* =========================================
+   THE MIDNIGHT ARCHIVES
+   Harry Potter + Stranger Things + TVD
+   COMPLETE WEBSITE CSS
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    overflow-x: hidden;
+    font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+img, video {
+    max-width: 100%;
+}
+
+/* =========================================
+   PAGE 1 — THE INVITATION
+   HOGWARTS / MAGICAL PORTAL
+========================================= */
+
+body.home-page {
+    min-height: 100vh;
+    padding: 30px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #f5e8d0;
+    background:
+        radial-gradient(circle at 50% 42%, rgba(102,65,132,.42), transparent 48%),
+        linear-gradient(145deg, #080d19, #1d1b32 55%, #090b15);
+}
+
+.invitation-screen {
+    position: relative;
+    width: 100%;
+    max-width: 850px;
+    padding: 60px 35px;
+    background: rgba(12,16,30,.9);
+    border: 2px solid #b99a64;
+    outline: 1px solid rgba(185,154,100,.4);
+    outline-offset: 8px;
+    box-shadow: 0 0 38px rgba(111,74,151,.3),
+                inset 0 0 35px rgba(42,65,100,.3);
+}
+
+.invitation-screen::before,
+.invitation-screen::after {
+    content: "✦";
+    position: absolute;
+    color: #e4c88f;
+    font-size: 28px;
+}
+
+.invitation-screen::before {
+    top: 17px;
+    left: 20px;
+}
+
+.invitation-screen::after {
+    bottom: 17px;
+    right: 20px;
+}
+
+.magic-emblem {
+    color: #e4c88f;
+    font-size: 55px;
+    margin-bottom: 25px;
+    text-shadow: 0 0 22px #b99a64;
+    animation: emblemGlow 3s ease-in-out infinite alternate;
+}
+
+.welcome-line {
+    font-family: "Cinzel", Georgia, serif;
+    color: #d4b77e;
+    font-size: 13px;
+    letter-spacing: 5px;
+    margin-bottom: 28px;
+}
+
+.invitation-message {
+    font-family: "Cinzel", Georgia, serif;
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 1.6;
+    margin-bottom: 42px;
+    color: #f3e6ce;
+}
+
+.magic-letter {
+    max-width: 600px;
+    margin: auto;
+}
+
+.magic-letter summary {
+    display: inline-block;
+    list-style: none;
+    cursor: pointer;
+    padding: 16px 28px;
+    color: #ead19b;
+    border: 1px solid #c7a96f;
+    background: rgba(28,32,53,.8);
+    font-family: "Cinzel", Georgia, serif;
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+.magic-letter summary::-webkit-details-marker {
+    display: none;
+}
+
+.letter-seal {
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+.letter-content {
+    position: relative;
+    max-width: 540px;
+    margin: 35px auto 0;
+    padding: 35px 25px;
+    background: linear-gradient(145deg, #f0dfbd, #d9bd91);
+    color: #38243a;
+    border: 6px double #957143;
+    box-shadow: 0 12px 35px rgba(0,0,0,.5);
+    animation: letterReveal .8s ease both;
+}
+
+.letter-content h2,
+.letter-content h3 {
+    font-family: "Cinzel", Georgia, serif;
+    color: #642d48;
+}
+
+.letter-content h2 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.letter-content h3 {
+    font-size: 20px;
+    margin-top: 12px;
+}
+
+.letter-content p {
+    font-size: 20px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.letter-signature {
+    font-style: italic;
+    margin-top: 20px;
+}
+
+.letter-content a {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 25px;
+    background: #30243b;
+    color: #ead19b;
+    border: 1px solid #a9824e;
+    text-decoration: none;
+    font-family: "Cinzel", Georgia, serif;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+/* =========================================
+   PAGE 2 — HER PHOTOS
+   MAGICAL PORTRAIT FRAMES
+========================================= */
+
+body.home-memories-page {
+    min-height: 100vh;
+    position: relative;
+    padding: 65px 25px;
+    text-align: center;
+    color: #f3e5ce;
+    background:
+        radial-gradient(ellipse at top left, rgba(110,75,150,.3), transparent 45%),
+        radial-gradient(ellipse at bottom right, rgba(155,105,75,.2), transparent 45%),
+        linear-gradient(145deg, #111426, #282139, #101321);
+}
+
+.home-photo-gallery {
+    max-width: 1000px;
+    margin: 20px auto 45px;
+    text-align: center;
+}
+
+.home-photo-gallery > div {
+    display: inline-block;
+    vertical-align: top;
+    width: 43%;
+    margin: 22px 2%;
+    padding: 13px;
+    background: linear-gradient(145deg, #e8d8bb, #cbb28f);
+    border: 7px ridge #92734e;
+    box-shadow: 0 12px 28px rgba(0,0,0,.5);
+    animation: photoRise .9s ease both,
+               gentleFloat 7s ease-in-out 1s infinite alternate;
+}
+
+.home-photo-gallery > div:nth-child(2) {
+    animation-delay: .2s, 2s;
+}
+
+.home-photo-gallery > div:nth-child(3) {
+    animation-delay: .4s, 1s;
+}
+
+.home-photo-gallery > div:nth-child(4) {
+    animation-delay: .6s, 3s;
+}
+
+.home-photo-gallery img {
+    display: block;
+    width: 100%;
+    height: 320px;
+    object-fit: contain;
+    background: #171624;
+    border: 2px solid #8b704d;
+}
+
+.home-photo-gallery p {
+    color: #352638;
+    font-size: 21px;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-top: 15px;
+    padding: 5px;
+}
+
+.magic-sparkle {
+    position: absolute;
+    color: #e4c88f;
+    font-size: 28px;
+    text-shadow: 0 0 15px #d3a86d;
+    pointer-events: none;
+    animation: sparkleFloat 4s ease-in-out infinite alternate;
+}
+
+.sparkle-one {
+    top: 8%;
+    left: 8%;
+}
+
+.sparkle-two {
+    top: 25%;
+    right: 7%;
+    animation-delay: 1s;
+}
+
+.sparkle-three {
+    bottom: 25%;
+    left: 6%;
+    animation-delay: 2s;
+}
+
+.sparkle-four {
+    bottom: 10%;
+    right: 9%;
+    animation-delay: 1.5s;
+}
+
+.memory-divider {
+    margin: 45px auto 30px;
+    color: #e1c58e;
+    font-family: "Cinzel", Georgia, serif;
+    font-size: 22px;
+    letter-spacing: 3px;
+}
+
+.memory-note {
+    max-width: 680px;
+    margin: 0 auto 40px;
+    padding: 25px 30px;
+    background: rgba(24,27,45,.85);
+    border: 1px solid #b99a64;
+    box-shadow: 0 0 22px rgba(185,154,100,.15);
+    animation: photoRise 1.2s ease both;
+}
+
+.note-symbol {
+    color: #e4c88f;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.memory-note p:not(.note-symbol) {
+    color: #f2e4ce;
+    font-size: 21px;
+    line-height: 1.6;
+    font-style: italic;
+}
+
+body.home-memories-page > a {
+    display: inline-block;
+    margin: 15px auto 25px;
+    padding: 15px 32px;
+    color: #f1d99f;
+    background: #25243a;
+    border: 1px solid #c5a46d;
+    text-decoration: none;
+    font-family: "Cinzel", Georgia, serif;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+/* =========================================
+   PAGE 3 — CLASSIFIED FILE
+   STRANGER THINGS / HAWKINS DOSSIER
+========================================= */
+
+.archive-page {
+    min-height: 100vh;
+    margin: 0;
+    padding: 40px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at center, rgba(110,13,29,.35), transparent 55%),
+        linear-gradient(145deg, #07090d, #1b0b13, #07090d);
+    color: #f0d9d2;
+}
+
+.archive-page::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background:
+        linear-gradient(115deg, transparent 15%, rgba(180,25,45,.3) 15.2%, transparent 15.5%),
+        linear-gradient(75deg, transparent 82%, rgba(180,25,45,.3) 82.2%, transparent 82.5%);
+    animation: redPulse 4s ease-in-out infinite alternate;
+}
+
+.archive-card {
+    width: 85%;
+    max-width: 650px;
+    padding: 40px 25px;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+    background: linear-gradient(145deg, #180e16, #09090e);
+    border: 3px dashed #a52b42;
+    box-shadow: 0 0 25px rgba(180,0,35,.4),
+                0 0 65px rgba(100,0,20,.25),
+                inset 0 0 30px rgba(120,0,25,.12);
+    animation: photoRise 1.2s ease both;
+}
+
+.archive-card h1 {
+    font-family: "Cinzel", Georgia, serif;
+    color: #efb0ad;
+    font-size: 30px;
+    letter-spacing: 3px;
+    margin: 15px 0;
+    text-shadow: 0 0 15px #a52b42;
+}
+
+.archive-card h2 {
+    font-family: "Cinzel", Georgia, serif;
+    color: #e0a0a0;
+    font-size: 21px;
+    letter-spacing: 2px;
+    margin: 25px 0 15px;
+}
+
+.stickers {
+    color: #e08c91;
+    font-size: 22px;
+    letter-spacing: 5px;
+}
+
+.archive-lock {
+    color: #e9a2a2;
+    font-size: 48px;
+    text-shadow: 0 0 18px #b90028;
+    animation: lockGlow 3s ease-in-out infinite alternate;
+}
+
+.confidential-text {
+    color: #d58c92;
+    font-family: "Cinzel", Georgia, serif;
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+.archive-divider {
+    color: #bd5264;
+    margin: 25px 0;
+    letter-spacing: 3px;
+}
+
+.archive-card p {
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+.proceed-text {
+    color: #e7a0a0;
+    font-style: italic;
+    margin-top: 25px;
+}
+
+.unlock-button {
+    display: inline-block;
+    margin: 18px 0;
+    padding: 14px 28px;
+    color: #fff0e8;
+    background: linear-gradient(135deg, #841c32, #310b18);
+    border: 1px solid #d05a69;
+    text-decoration: none;
+    font-family: "Cinzel", Georgia, serif;
+    font-size: 14px;
+    letter-spacing: 2px;
+    box-shadow: 0 0 20px rgba(190,20,50,.45);
+    animation: portalPulse 2.5s ease-in-out infinite alternate;
+}
+
+.small-note {
+    color: #d58c92;
+    font-style: italic;
+    font-size: 16px !important;
+}
+
+.archive-sparkle {
+    position: absolute;
+    color: #e17b83;
+    opacity: .7;
+    z-index: 1;
+    animation: sparkleFloat 5s ease-in-out infinite alternate;
+}
+
+.archive-sparkle-one {
+    top: 12%;
+    left: 12%;
+    font-size: 25px;
+}
+
+.archive-sparkle-two {
+    top: 25%;
+    right: 12%;
+    font-size: 20px;
+    animation-delay: 1s;
+}
+
+.archive-sparkle-three {
+    bottom: 15%;
+    left: 15%;
+    font-size: 30px;
+    animation-delay: 2s;
+}
+
+.archive-sparkle-four {
+    bottom: 20%;
+    right: 13%;
+    font-size: 24px;
+    animation-delay: 1.5s;
+}
+
+/* =========================================
+   PAGE 4 — SECRET CLIPS
+   HAWKINS CCTV MONITORS
+========================================= */
+
+.clips-page {
+    min-height: 100vh;
+    margin: 0;
+    padding: 45px 20px;
+    text-align: center;
+    color: #cbd8c4;
+    background:
+        radial-gradient(ellipse at top, rgba(53,87,57,.2), transparent 55%),
+        linear-gradient(145deg, #050908, #111a15, #050807);
+}
+
+.clips-page::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 5;
+    pointer-events: none;
+    background: repeating-linear-gradient(
+        to bottom,
+        transparent 0,
+        transparent 3px,
+        rgba(0,0,0,.16) 4px
+    );
+}
+
+.clips-heading {
+    position: relative;
+    z-index: 1;
+    font-family: "Cinzel", Georgia, serif;
+    color: #c5d4bd;
+    font-size: 30px;
+    letter-spacing: 3px;
+    margin: 15px 0;
+    text-shadow: 0 0 12px rgba(100,180,110,.45);
+}
+
+.clips-heading::after {
+    content: "HAWKINS SECURITY SYSTEM  //  FOOTAGE ARCHIVE";
+    display: block;
+    margin-top: 15px;
+    color: #82947c;
+    font-family: monospace;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.video-gallery {
+    position: relative;
+    z-index: 1;
+    max-width: 1100px;
+    margin: 35px auto;
+    text-align: center;
+}
+
+.video-gallery > div {
+    display: inline-block;
+    vertical-align: top;
+    width: 43%;
+    margin: 18px 2%;
+    padding: 15px;
+    background: #0a100e;
+    border: 7px ridge #405344;
+    box-shadow: 0 0 15px rgba(70,120,75,.2),
+                inset 0 0 18px #000;
+    animation: monitorRise 1s ease both,
+               gentleFloat 7s ease-in-out 1s infinite alternate;
+}
+
+.video-gallery > div:nth-child(2) {
+    animation-delay: .2s, 2s;
+}
+
+.video-gallery > div:nth-child(3) {
+    animation-delay: .4s, 1s;
+}
+
+.video-gallery > div:nth-child(4) {
+    animation-delay: .6s, 3s;
+}
+
+.rec-label {
+    color: #f05b5b;
+    font-family: monospace;
+    font-size: 13px;
+    letter-spacing: 3px;
+    text-align: left;
+    text-shadow: 0 0 8px red;
+    animation: recBlink 1.2s infinite;
+}
+
+.video-gallery video {
+    display: block;
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    margin: 10px auto;
+    background: #000;
+    border: 3px solid #52634e;
+    box-shadow: 0 0 12px rgba(80,140,80,.2);
+}
+
+.video-gallery > div > p:not(.rec-label) {
+    color: #d5e0d0;
+    font-size: 23px;
+    line-height: 1.6;
+    margin: 18px 0 8px;
+}
+
+.clips-next {
+    position: relative;
+    z-index: 1;
+    display: inline-block;
+    margin: 25px 0 15px;
+    padding: 13px 30px;
+    color: #c7d3c0;
+    background: #101a13;
+    border: 1px solid #647d61;
+    text-decoration: none;
+    font-family: "Cinzel", Georgia, serif;
+    letter-spacing: 2px;
+    box-shadow: 0 0 15px rgba(80,140,80,.2);
+}
+
+/* =========================================
+   PAGE 5 — IDK GALLERY
+   SCRAPBOOK / POLAROID WALL
+========================================= */
+
+.chaos-page {
+    min-height: 100vh;
+    padding: 45px 20px 60px;
+    text-align: center;
+    color: #492d38;
+    background:
+        radial-gradient(circle at top left, rgba(255,255,255,.8), transparent 35%),
+        repeating-linear-gradient(0deg, #e9d9c8, #e9d9c8 28px, #e2d0bd 29px);
+}
+
+.chaos-page h1 {
+    max-width: 950px;
+    margin: 10px auto 40px;
+    color: #783f55;
+    font-family: "Cinzel", Georgia, serif;
+    font-size: 30px;
+    line-height: 1.5;
+    text-shadow: 1px 2px 0 #fff3e8;
+}
+
+.chaos-gallery {
+    max-width: 1150px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.chaos-item {
+    display: inline-block;
+    vertical-align: top;
+    width: 29%;
+    margin: 1.5%;
+    padding: 13px 13px 20px;
+    background: #fffaf1;
+    border: 1px solid #d5c1a9;
+    box-shadow: 3px 8px 18px rgba(74,48,48,.22);
+    animation: scrapbookAppear .9s ease both,
+               gentleFloat 7s ease-in-out 1s infinite alternate;
+}
+
+.chaos-item:nth-child(2) {
+    animation-delay: .15s, 2s;
+}
+
+.chaos-item:nth-child(3) {
+    animation-delay: .3s, 1s;
+}
+
+.chaos-item:nth-child(4) {
+    animation-delay: .45s, 3s;
+}
+
+.chaos-item:nth-child(5) {
+    animation-delay: .6s, 2.5s;
+}
+
+.chaos-item img {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    background: #eee4d8;
+    border: 1px solid #d7c5b0;
+}
+
+.chaos-item p {
+    color: #573747;
+    font-size: 21px;
+    line-height: 1.5;
+    margin: 15px 2px 5px;
+    font-style: italic;
+}
+
+.chaos-page > a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 14px 30px;
+    color: #fff3e8;
+    background: #743c53;
+    border: 1px solid #a56e7e;
+    text-decoration: none;
+    font-family: "Cinzel", Georgia, serif;
+    font-size: 15px;
+    letter-spacing: 2px;
+    box-shadow: 0 5px 15px rgba(74,48,48,.2);
+}
+
+/* =========================================
+   PAGE 6 — OUR BOND
+   CINEMATIC FILM NEGATIVES
+========================================= */
+
+.bond-page {
+    min-height: 100vh;
+    padding: 40px 20px 65px;
+    text-align: center;
+    color: #f1e5d4;
+    background:
+        radial-gradient(ellipse at center, rgba(83,43,65,.35), transparent 65%),
+        linear-gradient(180deg, #0b101c, #1d1727, #090e18);
+}
+
+.bond-page h1 {
+    max-width: 950px;
+    margin: 15px auto 45px;
+    color: #e6c9a1;
+    font-family: "Cinzel", Georgia, serif;
+    font-size: 30px;
+    line-height: 1.5;
+    text-shadow: 0 0 15px rgba(185,125,95,.4);
+}
+
+.bond-gallery {
+    position: relative;
+    max-width: 1100px;
+    margin: 0 auto 45px;
+    padding: 15px 0;
+    text-align: center;
+}
+
+.bond-gallery::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 2px;
+    background: linear-gradient(
+        to bottom,
+        transparent,
+        #a67d65,
+        #e0bd91,
+        #a67d65,
+        transparent
+    );
+    box-shadow: 0 0 12px rgba(220,170,130,.4);
+}
+
+.bond-video {
+    position: relative;
+    z-index: 1;
+    display: inline-block;
+    vertical-align: top;
+    width: 43%;
+    margin: 18px 2%;
+    padding: 18px 13px 13px;
+    background:
+        radial-gradient(circle at 10px 10px, #c6a77b 0 3px, transparent 3.5px) top left / 20px 20px repeat-x,
+        radial-gradient(circle at 10px 10px, #c6a77b 0 3px, transparent 3.5px) bottom left / 20px 20px repeat-x,
+        #17131d;
+    border: 3px solid #8c6a58;
+    box-shadow: 0 10px 25px rgba(0,0,0,.55);
+    animation: photoRise .9s ease both,
+               gentleFloat 7s ease-in-out 1s infinite alternate;
+}
+
+.bond-video:nth-child(odd) {
+    margin-right: 7%;
+}
+
+.bond-video:nth-child(even) {
+    margin-left: 7%;
+}
+
+.bond-video video {
+    display: block;
+    width: 100%;
+    height: 230px;
+    max-width: 100%;
+    object-fit: contain;
+    background: #08060b;
+    border: 1px solid #806b5e;
+}
+
+.bond-video p {
+    color: #f0dfc8;
+    font-size: 20px;
+    line-height: 1.5;
+    margin: 13px 3px 5px;
+    text-align: center;
+}
+
+.bond-page > a {
+    position: relative;
+    z-index: 2;
+    display: inline-block;
+    margin-top: 15px;
+    padding: 14px 35px;
+    color: #f2d9b7;
+    background: #302333;
+    border: 1px solid #b38a69;
+    text-decoration: none;
+    font-family: "Cinzel", Georgia, serif;
+    font-size: 15px;
+    letter-spacing: 2px;
+    box-shadow: 0 0 18px rgba(175,91,105,.25);
+}
+
+/* =========================================
+   PAGE 7 — FAVOURITE HUMANS
+   VAMPIRE DIARIES PORTRAIT GALLERY
+========================================= */
+
+.favourites-page {
+    min-height: 100vh;
+    padding: 45px 20px 65px;
+    text-align: center;
+    color: #f0dce0;
+    background:
+        radial-gradient(ellipse at top, rgba(105,24,49,.35), transparent 55%),
+        linear-gradient(145deg, #0c090f, #26101c, #09080e);
+}
+
+.favourites-page h1 {
+    font-family: "Cinzel", Georgia, serif;
+    color: #e8c4c7;
+    font-size: 34px;
+    letter-spacing: 3px;
+    margin: 15px auto 50px;
+    text-shadow: 0 0 18px rgba(170,45,75,.55);
+}
+
+/* Main gallery layout */
+.favourites-page .favourites-gallery {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto 45px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 28px;
+}
+
+/* Shared photo card */
+.favourites-page .favourite-photo {
+    display: block;
+    padding: 13px;
+    background: linear-gradient(145deg, #311927, #160f18);
+    border: 3px double #a96b78;
+    outline: 1px solid rgba(205,137,147,.35);
+    outline-offset: 5px;
+    box-shadow: 0 0 22px rgba(0,0,0,.7),
+                inset 0 0 20px rgba(120,20,50,.15);
+    animation: portraitAppear .9s ease both,
+               gentleFloat 7s ease-in-out 1s infinite alternate;
+}
+
+/* First photo: solo portrait centred on its own row */
+.favourites-page .favourites-gallery > .favourite-photo:first-child {
+    flex: 0 0 380px;
+    width: 380px;
+    max-width: 90%;
+    margin: 0 auto 12px;
+    border: 7px ridge #a96b78;
+    outline: 2px solid rgba(205,137,147,.4);
+    outline-offset: 5px;
+}
+
+/* Remaining three: horizontal row */
+.favourites-page .favourites-gallery > .favourite-photo:nth-child(n+2) {
+    flex: 0 1 245px;
+    width: 245px;
+    max-width: 29%;
+    margin: 0;
+    border: 2px solid #b77a87;
+    outline: none;
+    background: linear-gradient(160deg, #3b1b2a, #170d17);
+    box-shadow: 0 8px 25px rgba(0,0,0,.55);
+}
+
+.favourite-photo:nth-child(2) {
+    animation-delay: .2s, 2s;
+}
+
+.favourite-photo:nth-child(3) {
+    animation-delay: .4s, 1s;
+}
+
+.favourite-photo:nth-child(4) {
+    animation-delay: .6s, 3s;
+}
+
+.favourite-photo img {
+    display: block;
+    width: 100%;
+    height: 290px;
+    object-fit: contain;
+    background: #100b16;
+    border: 1px solid #a96b78;
+}
+
+.favourites-gallery > .favourite-photo:first-child img {
+    height: 360px;
+}
+
+.favourite-photo p {
+    color: #f0dce0;
+    font-size: 23px;
+    line-height: 1.5;
+    margin: 17px 3px 5px;
+}
+
+.favourites-page > a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 15px 32px;
+    color: #f4d9dc;
+    background: linear-gradient(135deg, #60233d, #25121e);
+    border: 1px solid #c18b91;
+    text-decoration: none;
+    font-family: "Cinzel", Georgia, serif;
+    font-size: 15px;
+    letter-spacing: 2px;
+    box-shadow: 0 0 20px rgba(175,55,85,.3);
+}
+
+/* =========================================
+   PAGE 8 — THE END
+   SOFT SCRAPBOOK / FINAL CHAPTER
+========================================= */
+
+.ending-page {
+    min-height: 100vh;
+    padding: 55px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #492d38;
+    background:
+        radial-gradient(ellipse at top, rgba(255,231,219,.85), transparent 55%),
+        linear-gradient(145deg, #d8b9b7, #f0d9ca, #c7a4aa);
+}
+
+.ending-page h1,
+.ending-page p,
+.ending-page h2 {
+    width: 100%;
+    max-width: 750px;
+    box-sizing: border-box;
+    animation: endingReveal 1.2s ease both;
+}
+
+.ending-page h1 {
+    color: #71374c;
+    font-family: "Cinzel", Georgia, serif;
+    font-size: 42px;
+    letter-spacing: 5px;
+    margin: 0 auto 35px;
+    text-shadow: 1px 2px 0 rgba(255,255,255,.5);
+}
+
+.ending-page p {
+    background: rgba(255,249,239,.85);
+    padding: 17px 25px;
+    margin: 10px auto;
+    border-left: 3px solid #9c6476;
+    border-right: 3px solid #9c6476;
+    box-shadow: 0 5px 18px rgba(74,48,48,.13);
+    font-size: 21px;
+    line-height: 1.7;
+}
+
+.ending-page p:nth-of-type(2) {
+    padding: 25px 30px;
+    font-size: 23px;
+}
+
+.ending-page h2 {
+    color: #71374c;
+    font-family: "Cinzel", Georgia, serif;
+    font-size: 21px;
+    letter-spacing: 2px;
+    line-height: 1.7;
+    margin: 35px auto 0;
+}
+
+/* =========================================
+   ANIMATIONS
+========================================= */
+
+@keyframes emblemGlow {
+    from {
+        text-shadow: 0 0 8px #b99a64;
+    }
+    to {
+        text-shadow: 0 0 28px #e4c88f;
+    }
+}
+
+@keyframes letterReveal {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes photoRise {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes sparkleFloat {
+    from {
+        opacity: .4;
+        transform: translateY(0);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(-14px);
+    }
+}
+
+@keyframes redPulse {
+    from { opacity: .3; }
+    to { opacity: .9; }
+}
+
+@keyframes lockGlow {
+    from { text-shadow: 0 0 8px #8d1b30; }
+    to { text-shadow: 0 0 25px #ed526a; }
+}
+
+@keyframes portalPulse {
+    from {
+        box-shadow: 0 0 10px rgba(190,20,50,.3);
+    }
+    to {
+        box-shadow: 0 0 28px rgba(220,20,50,.75);
+    }
+}
+
+@keyframes recBlink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: .4; }
+}
+
+@keyframes monitorRise {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes scrapbookAppear {
+    from {
+        opacity: 0;
+        transform: translateY(15px) rotate(-1deg);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) rotate(0);
+    }
+}
+
+@keyframes portraitAppear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes endingReveal {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes gentleFloat {
+    from { translate: 0 0; }
+    to { translate: 0 -5px; }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE DESIGN
+========================================= */
+
+@media screen and (max-width: 700px) {
+
+    body.home-page {
+        padding: 20px;
+    }
+
+    .invitation-screen {
+        padding: 42px 20px;
+    }
+
+    .invitation-message {
+        font-size: 23px;
+    }
+
+    .welcome-line {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .letter-content {
+        padding: 25px 15px;
+    }
+
+    .letter-content h2 {
+        font-size: 20px;
+    }
+
+    .letter-content p {
+        font-size: 17px;
+    }
+
+    body.home-memories-page {
+        padding: 35px 15px;
+    }
+
+    .home-photo-gallery > div {
+        display: block;
+        width: 90%;
+        margin: 25px auto;
+    }
+
+    .home-photo-gallery img {
+        height: 300px;
+    }
+
+    .home-photo-gallery p {
+        font-size: 18px;
+    }
+
+    .memory-divider {
+        font-size: 16px;
+        letter-spacing: 1px;
+    }
+
+    .memory-note {
+        padding: 20px;
+    }
+
+    .memory-note p:not(.note-symbol) {
+        font-size: 18px;
+    }
+
+    .archive-card {
+        width: 90%;
+        padding: 30px 18px;
+    }
+
+    .archive-card h1 {
+        font-size: 23px;
+    }
+
+    .archive-card h2 {
+        font-size: 18px;
+    }
+
+    .clips-heading {
+        font-size: 22px;
+        line-height: 1.5;
+    }
+
+    .clips-heading::after {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .video-gallery > div {
+        display: block;
+        width: 90%;
+        margin: 20px auto;
+    }
+
+    .video-gallery > div > p:not(.rec-label) {
+        font-size: 20px;
+    }
+
+    .chaos-page h1 {
+        font-size: 23px;
+    }
+
+    .chaos-item {
+        display: block;
+        width: 90%;
+        margin: 22px auto;
+    }
+
+    .chaos-item img {
+        height: 250px;
+    }
+
+    .bond-page h1 {
+        font-size: 23px;
+    }
+
+    .bond-gallery::before {
+        left: 12px;
+    }
+
+    .bond-video,
+    .bond-video:nth-child(odd),
+    .bond-video:nth-child(even) {
+        display: block;
+        width: 90%;
+        margin: 25px auto;
+    }
+
+    .bond-video video {
+        height: 230px;
+    }
+
+    .favourites-page h1 {
+        font-size: 25px;
+    }
+
+    .favourites-page .favourites-gallery {
+        gap: 12px;
+    }
+
+    .favourites-page .favourites-gallery > .favourite-photo:first-child {
+        flex-basis: 78%;
+        max-width: 78%;
+    }
+
+    .favourites-page .favourites-gallery > .favourite-photo:nth-child(n+2) {
+        flex: 0 0 30%;
+        width: 30%;
+        max-width: 30%;
+        padding: 6px;
+    }
+
+    .favourite-photo img {
+        height: 180px;
+    }
+
+    .favourites-gallery > .favourite-photo:first-child img {
+        height: 280px;
+    }
+
+    .favourite-photo p {
+        font-size: 16px;
+    }
+
+    .ending-page {
+        padding: 40px 15px;
+    }
+
+    .ending-page h1 {
+        font-size: 30px;
+    }
+
+    .ending-page p {
+        font-size: 18px;
+        padding: 15px;
+    }
+
+    .ending-page p:nth-of-type(2) {
+        font-size: 20px;
+    }
+
+    .ending-page h2 {
+        font-size: 17px;
+    }
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+    }
+}
+/* =========================================
+   MORE VISIBLE WEBSITE ANIMATIONS
+========================================= */
+
+/* Photos gently move up and down */
+.home-photo-gallery > div,
+.chaos-item,
+.bond-video,
+.favourite-photo,
+.video-gallery > div {
+    animation: noticeableFloat 3.5s ease-in-out infinite alternate,
+               frameGlow 3s ease-in-out infinite alternate;
+}
+
+/* Different timing so everything doesn't move together */
+.home-photo-gallery > div:nth-child(2),
+.chaos-item:nth-child(2),
+.bond-video:nth-child(2),
+.favourite-photo:nth-child(2),
+.video-gallery > div:nth-child(2) {
+    animation-delay: .5s, .3s;
+}
+
+.home-photo-gallery > div:nth-child(3),
+.chaos-item:nth-child(3),
+.bond-video:nth-child(3),
+.favourite-photo:nth-child(3),
+.video-gallery > div:nth-child(3) {
+    animation-delay: 1s, .7s;
+}
+
+.home-photo-gallery > div:nth-child(4),
+.chaos-item:nth-child(4),
+.bond-video:nth-child(4),
+.favourite-photo:nth-child(4),
+.video-gallery > div:nth-child(4) {
+    animation-delay: 1.5s, 1s;
+}
+
+/* Invitation card gets a gentle glow */
+.invitation-screen {
+    animation: invitationGlow 3s ease-in-out infinite alternate;
+}
+
+/* Magical emblem slowly rotates */
+.magic-emblem {
+    animation: emblemMovement 5s ease-in-out infinite;
+}
+
+/* Sparkles travel around the pages */
+.magic-sparkle,
+.archive-sparkle {
+    animation: sparkleTravel 3s ease-in-out infinite alternate;
+}
+
+/* Classified file gently pulses */
+.archive-card {
+    animation: dossierPulse 3.5s ease-in-out infinite alternate;
+}
+
+/* Buttons get a soft breathing glow */
+.unlock-button,
+.clips-next,
+.bond-page > a,
+.favourites-page > a,
+.chaos-page > a,
+body.home-memories-page > a {
+    animation: buttonGlow 2s ease-in-out infinite alternate;
+}
+
+/* =========================================
+   MOVEMENT KEYFRAMES
+========================================= */
+
+@keyframes noticeableFloat {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes frameGlow {
+    from {
+        box-shadow: 0 5px 18px rgba(0,0,0,.35);
+    }
+    to {
+        box-shadow: 0 10px 32px rgba(210,120,160,.4);
+    }
+}
+
+@keyframes invitationGlow {
+    from {
+        box-shadow: 0 0 25px rgba(111,74,151,.25);
+    }
+    to {
+        box-shadow: 0 0 55px rgba(150,105,210,.65);
+    }
+}
+
+@keyframes emblemMovement {
+    0%, 100% {
+        transform: rotate(-8deg) scale(1);
+    }
+    50% {
+        transform: rotate(8deg) scale(1.12);
+    }
+}
+
+@keyframes sparkleTravel {
+    from {
+        transform: translate(0, 0) rotate(0deg);
+        opacity: .4;
+    }
+    to {
+        transform: translate(12px, -20px) rotate(25deg);
+        opacity: 1;
+    }
+}
+
+@keyframes dossierPulse {
+    from {
+        box-shadow: 0 0 20px rgba(180,0,35,.25);
+    }
+    to {
+        box-shadow: 0 0 45px rgba(220,20,50,.65);
+    }
+}
+
+@keyframes buttonGlow {
+    from {
+        box-shadow: 0 0 8px rgba(200,120,150,.2);
+    }
+    to {
+        box-shadow: 0 0 25px rgba(220,140,180,.7);
+    }
+}
+/* CORRECT FAVOURITE HUMANS PHOTO ARRANGEMENT */
+
+.favourites-page .favourites-gallery {
+    display: block !important;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+/* Solo photo: its own centred row */
+.favourites-page .favourites-gallery > .favourite-photo:first-child {
+    display: block !important;
+    width: 380px !important;
+    max-width: 90% !important;
+    margin: 0 auto 40px !important;
+}
+
+/* Three group photos: one horizontal row underneath */
+.favourites-page .favourites-gallery > .favourite-photo:nth-child(n+2) {
+    display: inline-block !important;
+    vertical-align: top;
+    width: 28% !important;
+    max-width: 28% !important;
+    margin: 0 1% 25px !important;
+}
+
+.favourites-page .favourite-photo img {
+    width: 100%;
+    object-fit: contain;
+}
+
+/* Mobile adjustment */
+@media screen and (max-width: 700px) {
+    .favourites-page .favourites-gallery > .favourite-photo:first-child {
+        width: 78% !important;
+        max-width: 78% !important;
+        margin: 0 auto 30px !important;
+    }
+
+    .favourites-page .favourites-gallery > .favourite-photo:nth-child(n+2) {
+        width: 30% !important;
+        max-width: 30% !important;
+        margin: 0 1% 20px !important;
+        padding: 6px;
+    }
+}
+
+/* =================================
+   MOBILE SCREEN IMPROVEMENTS
+   ================================= */
+
+@media screen and (max-width: 700px) {
+
+    /* General spacing and text */
+    body {
+        font-size: 17px;
+        padding: 18px 12px;
+    }
+
+    h1 {
+        font-size: 29px;
+        line-height: 1.35;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    p {
+        font-size: 17px;
+        line-height: 1.7;
+    }
+
+    a {
+        font-size: 15px;
+        padding: 13px 18px;
+    }
+
+    /* 1. Invitation page */
+    .invitation-screen {
+        width: 96%;
+        max-width: none;
+        padding: 30px 16px;
+        margin: 35px auto;
+    }
+
+    .welcome-line {
+        font-size: 13px;
+    }
+
+    .invitation-message {
+        font-size: 23px;
+        line-height: 1.5;
+    }
+
+    .magic-letter {
+        width: 94%;
+        max-width: none;
+        margin: 25px auto 0;
+        padding: 18px 12px;
+    }
+
+    .letter-content {
+        font-size: 16px;
+    }
+
+    /* 2. Home memories */
+    .home-photo-gallery {
+        width: 100%;
+    }
+
+    .home-photo-gallery > div {
+        width: 46%;
+        margin: 1%;
+    }
+
+    .home-photo-gallery img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* 3. Classified file */
+    .archive-card {
+        width: 94%;
+        max-width: none;
+        padding: 28px 15px;
+        margin: 35px auto;
+    }
+
+    /* 4. Secret clips */
+    .video-gallery {
+        width: 100%;
+        gap: 14px;
+    }
+
+    .video-gallery > div {
+        width: 47%;
+        margin: 0;
+    }
+
+    .video-gallery video {
+        width: 100%;
+        height: auto;
+    }
+
+    /* 5. IDK Gallery */
+    .chaos-gallery {
+        width: 100%;
+    }
+
+    .chaos-item {
+        width: 46%;
+        margin: 1%;
+    }
+
+    .chaos-item img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* 6. Our Bond videos */
+    .bond-gallery {
+        width: 100%;
+    }
+
+    .bond-video {
+        width: 88%;
+        max-width: none;
+        margin: 22px auto;
+    }
+
+    .bond-video video {
+        width: 100%;
+        height: auto;
+    }
+
+    /* 7. Her Favourite Humans */
+    .favourites-gallery {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .favourite-photo:first-child {
+        width: 72%;
+        margin: 0 auto 12px;
+    }
+
+    .favourite-photo:not(:first-child) {
+        width: 30%;
+        margin: 0;
+    }
+
+    .favourite-photo img {
+        width: 100%;
+        height: auto;
+    }
+
+    .favourite-photo p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    /* 8. Ending page */
+    .ending-page h1 {
+        font-size: 30px;
+    }
+
+    .ending-page p {
+        font-size: 17px;
+        line-height: 1.8;
+    }
+
+}
